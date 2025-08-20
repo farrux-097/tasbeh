@@ -4,7 +4,7 @@ import { RotateCcw, ChevronUp, ChevronDown } from "lucide-react";
 const zikrlar = [
   { name: "Subhanalloh", limit: 33 },
   { name: "Alhamdulillah", limit: 33 },
-  { name: "Allohu Akbar", limit: 34 },
+  { name: "Allohu Akbar", limit: 33 },
 ];
 
 const Tasbix = () => {
@@ -58,25 +58,25 @@ const Tasbix = () => {
         <div className="w-full bg-gray-700 h-2 rounded mb-4">
           <div
             className="bg-white  h-2 rounded"
-            style={{ width: `${(count / current.limit) *    100}%` }}
+            style={{ width: `${(count / current.limit) * 100}%` }}
           />
         </div>
 
         <div className="flex gap-4 mt-2 items-center">
           <button
-            className="shadow-xl w-[80px] h-[80px] rounded-full bg-green-700 flex items-center justify-center"
+            className="shadow-md w-[43px] h-[43px] rounded-full bg-red-700 flex items-center justify-center"
+            onClick={decrement}
+          >
+            <ChevronDown className="w-6 h-6 text-white" />
+          </button>
+                    <button
+            className="shadow-xl w-[120px] h-[120px] rounded-full bg-green-700 flex items-center justify-center"
             onClick={increment}
           >
             <ChevronUp className="w-8 h-8 text-white" />
           </button>
           <button
-            className="shadow-md w-[50px] h-[50px] rounded-full bg-red-700 flex items-center justify-center"
-            onClick={decrement}
-          >
-            <ChevronDown className="w-6 h-6 text-white" />
-          </button>
-          <button
-            className="shadow-md w-[50px] h-[50px] rounded-full bg-yellow-600 flex items-center justify-center"
+            className="shadow-md w-[43px] h-[43px] rounded-full bg-yellow-600 flex items-center justify-center"
             onClick={reset}
           >
             <RotateCcw className="w-6 h-6 text-white" />
